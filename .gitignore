@@ -1,0 +1,9 @@
+# Compiled class files
+target/
+
+# IDE specific files
+.vscode/
+
+# Log files
+*.log
+errores.txt
